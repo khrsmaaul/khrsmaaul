@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:ff9a9e,50:fad0c4,100:a18cd1&height=230&section=header&text=Kharisma%20Fitriatul%20Aulia&fontSize=40&fontColor=4a2c6d&animation=twinkling&fontAlignY=40&desc=Junior%20Web%20Developer%20%E2%80%A2%20Full-Stack%20Enthusiast&descSize=18&descColor=4a2c6d&descAlignY=62" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:fad0c4,100:a18cd1&height=230&section=header&text=Kharisma%20Fitriatul%20Aulia&fontSize=40&fontColor=4a2c6d&animation=twinkling&fontAlignY=40&desc=Junior%20Web%20Developer%20%E2%80%A2%20Full-Stack%20Enthusiast&descSize=18&descColor=4a2c6d&descAlignY=62" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=560&lines=Halo%2C+aku+Kharisma+%F0%9F%91%8B;Junior+Web+Developer+%F0%9F%92%BB;Full-Stack+Web+Enthusiast+%F0%9F%9A%80;Selalu+semangat+belajar+hal+baru+%E2%9C%A8" alt="Typing SVG" />
@@ -140,6 +140,6 @@ Halo! Aku **Kharisma Fitriatul Aulia** 🌸
 
 > *"Setiap baris kode adalah satu langkah kecil menuju versi terbaik diriku."* ✨
 
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:a18cd1,50:fad0c4,100:ff9a9e&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a18cd1,50:fad0c4,100:ff9a9e&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
